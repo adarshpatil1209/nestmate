@@ -1,0 +1,1 @@
+export const ListingGrid = () => <div>ListingGrid</div>;\n

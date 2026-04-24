@@ -1,0 +1,1 @@
+export const ParentPortalLink = () => <div>ParentPortalLink</div>;\n

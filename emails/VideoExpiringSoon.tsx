@@ -1,0 +1,1 @@
+export const VideoExpiringSoon = () => <div>Email</div>;\n

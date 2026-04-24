@@ -1,0 +1,1 @@
+export const StatsCard = () => <div>StatsCard</div>;\n

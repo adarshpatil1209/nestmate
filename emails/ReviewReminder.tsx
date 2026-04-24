@@ -1,0 +1,1 @@
+export const ReviewReminder = () => <div>Email</div>;\n

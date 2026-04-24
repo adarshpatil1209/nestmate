@@ -1,0 +1,1 @@
+export const FlagModal = () => <div>FlagModal</div>;\n

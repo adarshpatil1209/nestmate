@@ -1,0 +1,1 @@
+export const VisitConfirmation = () => <div>Email</div>;\n

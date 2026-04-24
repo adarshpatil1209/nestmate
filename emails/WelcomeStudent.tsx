@@ -1,0 +1,1 @@
+export const WelcomeStudent = () => <div>Email</div>;\n

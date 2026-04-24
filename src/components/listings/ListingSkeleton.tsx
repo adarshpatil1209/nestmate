@@ -1,0 +1,1 @@
+export const ListingSkeleton = () => <div>ListingSkeleton</div>;\n

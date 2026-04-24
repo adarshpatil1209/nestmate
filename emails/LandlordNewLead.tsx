@@ -1,0 +1,1 @@
+export const LandlordNewLead = () => <div>Email</div>;\n

@@ -1,0 +1,1 @@
+export const VideoPlayer = () => <div>VideoPlayer</div>;\n

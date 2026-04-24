@@ -1,0 +1,1 @@
+export const SearchFilters = () => <div>SearchFilters</div>;\n

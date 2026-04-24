@@ -1,0 +1,1 @@
+export const PhotoGallery = () => <div>PhotoGallery</div>;\n
