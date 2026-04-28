@@ -1,1 +1,1 @@
-export const useListings = () => ({});\n
+export const useListings = () => ({});

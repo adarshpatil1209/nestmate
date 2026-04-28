@@ -1,1 +1,1 @@
-export const Badge = () => <span>Badge</span>;\n
+export const Badge = () => <span>Badge</span>;

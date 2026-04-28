@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Home, Twitter, Instagram, Linkedin } from 'lucide-react';
+import { Home, Send, Camera, Globe } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -18,13 +18,13 @@ export default function Footer() {
             </p>
             <div className="flex items-center gap-4">
               <a href="#" className="text-slate-400 hover:text-white transition-colors">
-                <Twitter className="w-5 h-5" />
+                <Send className="w-5 h-5" />
               </a>
               <a href="#" className="text-slate-400 hover:text-white transition-colors">
-                <Instagram className="w-5 h-5" />
+                <Camera className="w-5 h-5" />
               </a>
               <a href="#" className="text-slate-400 hover:text-white transition-colors">
-                <Linkedin className="w-5 h-5" />
+                <Globe className="w-5 h-5" />
               </a>
             </div>
           </div>

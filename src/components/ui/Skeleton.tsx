@@ -1,1 +1,1 @@
-export const Skeleton = () => <div>Skeleton</div>;\n
+export const Skeleton = () => <div>Skeleton</div>;

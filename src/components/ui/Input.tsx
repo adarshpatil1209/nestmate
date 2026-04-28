@@ -1,1 +1,1 @@
-export const Input = () => <input />;\n
+export const Input = () => <input />;

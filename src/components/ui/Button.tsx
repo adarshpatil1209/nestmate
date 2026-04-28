@@ -1,1 +1,1 @@
-export const Button = () => <button>Button</button>;\n
+export const Button = () => <button>Button</button>;

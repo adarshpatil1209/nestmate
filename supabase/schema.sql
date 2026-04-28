@@ -98,6 +98,8 @@ CREATE TABLE listing_unlocks (
   amount_paid integer NOT NULL,
   razorpay_payment_id varchar(100) UNIQUE NOT NULL,
   unlocked_at timestamp DEFAULT now(),
+  moved_in_at timestamp,
+  review_reminded_at timestamp,
   UNIQUE(student_id, listing_id)
 );
 

@@ -1,1 +1,1 @@
-export const Modal = () => <div>Modal</div>;\n
+export const Modal = () => <div>Modal</div>;

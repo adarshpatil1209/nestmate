@@ -1,2 +1,6 @@
 User-agent: *
-Allow: /\n
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+Sitemap: https://nestmate.vercel.app/sitemap.xml\n

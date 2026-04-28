@@ -1,1 +1,1 @@
-export const ListingGrid = () => <div>ListingGrid</div>;\n
+export const ListingGrid = () => <div>ListingGrid</div>;

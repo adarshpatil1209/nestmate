@@ -22,8 +22,8 @@ const envSchema = z.object({
 const envParsed = envSchema.safeParse(process.env);
 
 if (!envParsed.success) {
-  const missing = envParsed.error.errors.map((e) => e.path.join('.')).join(', ');
+  const missing = envParsed.error.issues.map((e) => e.path.join('.')).join(', ');
   throw new Error('Missing env var: ' + missing);
 }
 
-export const env = envParsed.data;\n
+export const env = envParsed.data;

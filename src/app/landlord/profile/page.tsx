@@ -1,1 +1,1 @@
-export default function Profile() { return <div>Profile</div>; }\n
+export default function Profile() { return <div>Profile</div>; }

@@ -43,6 +43,7 @@ export interface Listing {
   media: ListingMedia[];
   review_count: number; avg_rating: number;
   visit_slots: VisitSlot[];
+  reviews: Review[];
   created_at: Date;
 }
 
@@ -95,4 +96,4 @@ export interface ParentPortalData {
   student_name: string; listing_title: string; address: string;
   landlord_verified: boolean; safety_score: number;
   move_in_date: Date; emergency_contact: string;
-}\n
+}

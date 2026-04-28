@@ -1,1 +1,1 @@
-export const StarRating = () => <div>StarRating</div>;\n
+export const StarRating = () => <div>StarRating</div>;

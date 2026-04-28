@@ -1,1 +1,1 @@
-export const useUnlock = () => ({});\n
+export const useUnlock = () => ({});

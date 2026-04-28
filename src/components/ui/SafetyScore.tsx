@@ -1,1 +1,1 @@
-export const SafetyScore = () => <div>SafetyScore</div>;\n
+export const SafetyScore = () => <div>SafetyScore</div>;
