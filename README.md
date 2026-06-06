@@ -141,7 +141,7 @@ Contributions are welcome.
 First-year Computer Science (AI & ML) student passionate about building technology that solves real-world problems for students.
 
 - Portfolio: https://adarshpatil.tech
-- GitHub: https://github.com/adarshpatil1209
+- linkedin : https://www.linkedin.com/in/adarsh-patil-409465383/
 
 ---
 
