@@ -1,36 +1,152 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏠 NestMate
 
-## Getting Started
+> Helping students find housing, roommates, and a place they can truly call home.
 
-First, run the development server:
+NestMate is a student-focused housing platform designed to simplify the process of finding accommodation and compatible roommates near colleges and universities. The platform aims to reduce the stress of relocating by bringing housing discovery, roommate matching, and student networking into a single solution.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## 🚀 Overview
+
+Finding student accommodation can be challenging, especially when moving to a new city. Students often struggle with scattered listings, unreliable information, and difficulty finding roommates with similar lifestyles and budgets.
+
+NestMate addresses these problems by providing a centralized platform where students can:
+
+- Discover housing options near their college
+- Connect with potential roommates
+- Filter accommodations based on preferences
+- Make informed housing decisions
+
+---
+
+## ✨ Key Features
+
+### 🏠 Accommodation Discovery
+- Browse hostels, PGs, flats, and shared accommodations
+- Search near colleges and universities
+- Filter by budget and preferences
+- View accommodation details in one place
+
+### 👥 Roommate Matching
+- Find students with similar lifestyles
+- Match based on:
+  - Budget
+  - Study habits
+  - Sleep schedule
+  - Food preferences
+  - Cleanliness preferences
+  - Personal interests
+
+### 🔍 Smart Search & Filters
+- Location-based search
+- Budget filtering
+- Accommodation type filtering
+- Gender preferences
+- Amenities and facilities
+
+### 🔐 Secure Profiles
+- Student-focused accounts
+- Verified user system (planned)
+- Safer roommate discovery
+
+### 💬 Communication
+- Connect with potential roommates
+- Discuss housing requirements
+- Build housing groups before relocation
+
+---
+
+## 🎯 Target Audience
+
+- College students
+- Freshers relocating to a new city
+- Students looking for roommates
+- Hostel and PG seekers
+- Shared accommodation groups
+
+---
+
+
+
+## 📂 Project Structure
+
+```text
+nestmate/
+├── frontend/
+├── backend/
+├── database/
+├── assets/
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ⚙️ Getting Started
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Clone the Repository
 
-## Learn More
+```bash
+git clone https://github.com/adarshpatil1209/nestmate.git
+```
 
-To learn more about Next.js, take a look at the following resources:
+### Navigate to the Project
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+cd nestmate
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Install Dependencies
 
-## Deploy on Vercel
+```bash
+pip install -r requirements.txt
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Run the Development Server
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+python manage.py runserver
+```
+
+---
+
+## 🌱 Future Roadmap
+
+- AI-powered roommate recommendations
+- Student verification system
+- In-app messaging
+- Accommodation reviews and ratings
+- Interactive maps integration
+- Property owner dashboard
+- Mobile application
+- Community and discussion forums
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push your branch
+5. Open a Pull Request
+
+---
+
+## 👨‍💻 Developer
+
+**Adarsh Patil**
+
+First-year Computer Science (AI & ML) student passionate about building technology that solves real-world problems for students.
+
+- Portfolio: https://adarshpatil.tech
+- GitHub: https://github.com/adarshpatil1209
+
+---
+
+
+
+<p align="center">
+  Built  for students.
+</p>
